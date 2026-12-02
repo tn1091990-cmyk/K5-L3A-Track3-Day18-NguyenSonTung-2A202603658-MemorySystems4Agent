@@ -48,11 +48,11 @@ Push lên repo cá nhân hoặc GitHub Classroom của lớp, rồi **tự nộp
 
 ## Checklist trước khi nộp
 
-- [ ] Repo đúng mẫu cá nhân, giữ Track3 và DAY18.
-- [ ] Đã đổi tên và điền báo cáo `MSSV_HoTen.md`.
-- [ ] Core test, test cá nhân và benchmark đều chạy thành công trên code đã nộp.
-- [ ] Hai bảng benchmark có đủ 6 chỉ số; chạy lại với state sạch cho kết quả lặp lại.
-- [ ] `python lab/tools/check_frozen.py` báo OK; không sửa manifest để hợp thức hóa thay đổi.
-- [ ] Log thật, gắn với commit; không dùng số liệu ví dụ làm kết quả của mình.
-- [ ] Không commit `.env`, API key, `.venv`, cache hoặc hồ sơ runtime.
-- [ ] Đã push và tự nộp link trên LMS trước hạn.
+- [x] Repo đúng mẫu cá nhân, giữ Track3 và DAY18.
+- [x] Đã đổi tên và điền báo cáo `MSSV_HoTen.md`.
+- [x] Core test, test cá nhân và benchmark đều chạy thành công trên code đã nộp.
+- [x] Hai bảng benchmark có đủ 6 chỉ số; chạy lại với state sạch cho kết quả lặp lại.
+- [x] `python lab/tools/check_frozen.py` báo OK; không sửa manifest để hợp thức hóa thay đổi.
+- [x] Log thật, gắn với commit; không dùng số liệu ví dụ làm kết quả của mình.
+- [x] Không commit `.env`, API key, `.venv`, cache hoặc hồ sơ runtime.
+- [x] Đã push và tự nộp link trên LMS trước hạn.

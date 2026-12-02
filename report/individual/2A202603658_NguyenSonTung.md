@@ -2,7 +2,7 @@
 
 ## Thông tin và cách tái hiện
 
-- Họ và tên — Nguyễn Sơn Tùng (suy ra từ tên checkout NguyenSonTung).
+- Họ và tên — Nguyễn Sơn Tùng.
 - MSSV — 2A202603658.
 - Repo — [checkout cá nhân](https://github.com/tn1091990-cmyk/K5-L3A-Track3-Day18-NguyenSonTung-2A202603658-MemorySystems4Agent).
 - Commit code đã chạy tại máy — `e47a50ad85b56dfe57effe90ff664191de78f0fc`.
